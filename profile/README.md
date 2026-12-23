@@ -12,8 +12,10 @@ and 7G, using Apple firmware 2.0.5 as the base.
 |---|---|
 | [installer](https://github.com/RepriseOS/installer) | Desktop app to install, update and uninstall RepriseOS and manage extensions |
 | [repriseos](https://github.com/RepriseOS/repriseos) | Firmware patches, reverse engineering, build tools and the RVX extension SDK |
+| [reversing](https://github.com/RepriseOS/reversing) | Ghidra analysis and symbol definitions for iPod Classic firmware 2.0.5 |
 | [extensions](https://github.com/RepriseOS/extensions) | Extensions such as audio effects, themes and playback controls |
 | [homebrew](https://github.com/RepriseOS/homebrew) | Games and apps for the Homebrew extension, including Doom and Java ME ports |
+| [eapp-sdk](https://github.com/RepriseOS/eapp-sdk) | SDK and examples for building and packaging apps and games for the Homebrew extension |
 
 ### Get started
 
